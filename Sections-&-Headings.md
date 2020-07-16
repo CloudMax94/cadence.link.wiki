@@ -19,5 +19,3 @@ There are some generic terms that are used across the site when it comes to head
 - Skips that are exclusive to permadeath should always be prefixed "Permadeath ".
 - Skips that are exclusive to co-op should always be prefixed "Co-op ".
 - - If a trick is both Co-op and Permadeath exclusive, it should be prefixed "Co-op Permadeath ".
-
-# Version Exclusivity
